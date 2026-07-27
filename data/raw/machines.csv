@@ -1,0 +1,51 @@
+machine_id,machine_name,location,machine_type
+1,Machine_1,Mirandabury,CNC
+2,Machine_2,Youngburgh,Press
+3,Machine_3,Elizabethchester,CNC
+4,Machine_4,Boothchester,Lathe
+5,Machine_5,West Larrybury,CNC
+6,Machine_6,Lake Christophermouth,Lathe
+7,Machine_7,Whitneytown,CNC
+8,Machine_8,Garymouth,Lathe
+9,Machine_9,New Allison,Press
+10,Machine_10,Port Katherineton,CNC
+11,Machine_11,Vincentshire,CNC
+12,Machine_12,Kirkchester,Press
+13,Machine_13,Youngbury,CNC
+14,Machine_14,Brownfort,CNC
+15,Machine_15,Williamschester,Press
+16,Machine_16,Port Kimberlyhaven,Lathe
+17,Machine_17,East Andrew,Drill
+18,Machine_18,Jennifermouth,Lathe
+19,Machine_19,New Misty,CNC
+20,Machine_20,Port Allisonport,Lathe
+21,Machine_21,Millerhaven,Drill
+22,Machine_22,Brennanfurt,Lathe
+23,Machine_23,West Kara,Press
+24,Machine_24,Lake Karina,Lathe
+25,Machine_25,North Micheal,CNC
+26,Machine_26,Donnaville,Drill
+27,Machine_27,North Bryan,Lathe
+28,Machine_28,Priceberg,Drill
+29,Machine_29,West Donnamouth,Lathe
+30,Machine_30,Amandaport,Lathe
+31,Machine_31,Saundersside,Drill
+32,Machine_32,Mercermouth,Lathe
+33,Machine_33,Farleyland,Lathe
+34,Machine_34,Williamstown,CNC
+35,Machine_35,Kimtown,Press
+36,Machine_36,East Nicole,Drill
+37,Machine_37,Brockstad,Press
+38,Machine_38,North Crystal,Drill
+39,Machine_39,Lorettaborough,Drill
+40,Machine_40,Port Toniburgh,CNC
+41,Machine_41,East Michellefort,CNC
+42,Machine_42,South Eric,Lathe
+43,Machine_43,South Heidistad,Press
+44,Machine_44,West William,Lathe
+45,Machine_45,Christophermouth,Press
+46,Machine_46,Hughesview,Lathe
+47,Machine_47,Danielville,CNC
+48,Machine_48,Lake Christinafort,Press
+49,Machine_49,West Aliciaburgh,CNC
+50,Machine_50,South Stevenfort,Drill

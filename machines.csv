@@ -1,0 +1,50 @@
+machine_id,machine_name,location,machine_type
+1,Machine_1,Padillamouth,Lathe
+2,Machine_2,Lake Juliebury,Lathe
+3,Machine_3,Ingrammouth,Press
+1,Machine_4,Michaelchester,Lathe
+5,Machine_5,West Douglasstad,Lathe
+6,Machine_6,Devinfort,CNC
+7,Machine_7,Lake Steve,Drill
+8,Machine_8,Kellyside,Drill
+10,Machine_9,New Lynnbury,Press
+10,Machine_10,Veronicachester,Lathe
+11,Machine_11,West Christinamouth,Lathe
+12,Machine_12,New Leslie,Press
+13,Machine_13,South Nathan,Drill
+14,Machine_14,Sharpport,Lathe
+15,Machine_15,Port Toddfurt,Lathe
+16,Machine_16,Port Johnnyhaven,Lathe
+17,Machine_17,West Mariaville,CNC
+18,Machine_18,Cainview,Press
+19,Machine_19,South Anna,CNC
+20,Machine_20,Cookberg,Press
+21,Machine_21,Gonzalezshire,CNC
+22,Machine_22,Hollowayberg,Lathe
+23,Machine_23,South Annetown,Lathe
+24,Machine_24,Port Robertstad,Drill
+25,Machine_25,Burnstown,Drill
+26,Machine_26,Schaeferstad,CNC
+27,Machine_27,Barbaraborough,Press
+28,Machine_28,South Michelleside,Press
+29,Machine_29,New John,Lathe
+5,Machine_30,Contrerasbury,CNC
+31,Machine_31,West Samuel,Press
+32,Machine_32,Lake Debra,Drill
+33,Machine_33,Greenburgh,Press
+34,Machine_34,North Brianhaven,Lathe
+35,Machine_35,Williamborough,Lathe
+1,Machine_36,East Gregory,Lathe
+37,Machine_37,Smithside,CNC
+38,Machine_38,South Michaelborough,CNC
+39,Machine_39,Wallaceview,Lathe
+40,Machine_40,Fisherburgh,Lathe
+5,Machine_41,North Timothybury,Press
+42,Machine_42,New Adammouth,Drill
+43,Machine_43,Hawkinsside,Drill
+44,Machine_44,Lake Christopherberg,Drill
+45,Machine_45,North Christinehaven,Drill
+46,Machine_46,Jessicaton,Lathe
+47,Machine_47,Hollyland,Drill
+48,Machine_48,Port Brendaview,Press
+49,Machine_49,Hernandezton,Press

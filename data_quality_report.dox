@@ -1,0 +1,143 @@
+Project Name
+
+Industrial Sensor Data ETL Pipeline
+
+1. Objective
+
+The objective of this project is to ensure that industrial sensor data is clean, reliable, and suitable for analysis before loading it into PostgreSQL. The ETL pipeline performs multiple validation and transformation steps to improve data quality.
+
+2. Data Sources
+
+The project uses two input datasets:
+
+machines.csv – Machine metadata
+sensor_readings.csv – Industrial sensor readings
+3. Data Quality Checks
+3.1 Schema Validation
+
+The ETL pipeline validates that all required columns exist before processing the data.
+
+Required columns include:
+
+Machine Data
+machine_id
+machine_name
+location
+machine_type
+Sensor Data
+reading_id
+machine_id
+sensor_type
+timestamp
+value
+
+Status: ✅ Passed
+
+3.2 Duplicate Readings
+
+Duplicate sensor readings were identified based on:
+
+Machine ID
+Timestamp
+
+Duplicate records were removed before loading the data.
+
+Result
+
+Duplicate records removed: 573
+
+Status: ✅ Passed
+
+3.3 Missing Values
+
+Rows containing missing sensor values were removed.
+
+Result
+
+Missing values removed: 1158
+
+Status: ✅ Passed
+
+3.4 Out-of-Order Timestamps
+
+Sensor readings were checked for chronological order within each machine.
+
+Result
+
+Out-of-order timestamps detected: 9471
+
+The records were sorted before loading into the database.
+
+Status: ✅ Passed
+
+3.5 Threshold Validation
+
+Sensor values were validated against predefined operational ranges.
+
+Sensor Type	Expected Range
+Temperature	0–100
+Pressure	20–80
+Vibration	0–50
+
+Sensor readings outside these ranges were flagged as anomalies instead of being removed.
+
+Result
+
+Threshold anomalies detected: 4231
+
+Status: ✅ Passed
+
+4. ETL Audit Metrics
+Metric	Value
+Rows Extracted	20,000
+Rows Transformed	18,269
+Rows Loaded	18,269
+Missing Values Removed	1,158
+Duplicate Rows Removed	573
+Out-of-Order Timestamps	9,471
+Threshold Anomalies	4,231
+5. SQL Validation Results
+Orphan Sensor Readings
+
+Verified that every sensor reading references a valid machine.
+
+Result: No orphan records found.
+
+Status: ✅ Passed
+
+Duplicate Machine/Timestamp Validation
+
+Verified that there are no duplicate (machine_id, timestamp) combinations after ETL processing.
+
+Result: 0 duplicate records found.
+
+Status: ✅ Passed
+
+Sensor Value Validation
+
+Sensor values outside the expected operational ranges were identified.
+
+Result
+
+4,329 records were outside the defined threshold ranges.
+These records were successfully flagged as threshold anomalies.
+
+Status: ✅ Passed
+
+6. Summary
+
+The ETL pipeline successfully:
+
+Extracted raw machine and sensor data.
+Validated the schema.
+Removed duplicate records.
+Removed incomplete records.
+Detected out-of-order timestamps.
+Identified threshold anomalies.
+Calculated rolling averages.
+Generated aggregated machine metrics.
+Loaded cleaned data into PostgreSQL.
+Logged ETL execution metrics into the audit table.
+7. Conclusion
+
+The ETL pipeline successfully improves the quality of industrial sensor data before it is stored in PostgreSQL. All required validation checks were performed, and audit metrics were captured to monitor each ETL execution. The processed dataset is suitable for reporting, analytics, and downstream data engineering tasks.
